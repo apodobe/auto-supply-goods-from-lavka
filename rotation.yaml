@@ -1,0 +1,5 @@
+# Индекс round-robin для alternate_group в whitelist (обновляется при run once).
+
+groups:
+  pasta_barilla: 0
+  plant_milk: 0

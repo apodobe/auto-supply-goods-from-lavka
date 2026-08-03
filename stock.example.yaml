@@ -1,0 +1,10 @@
+# Локальные остатки (не коммитьте stock.yaml с реальными данными).
+# Пайплайн once пока не читает этот файл — используйте enabled: false в whitelist.
+
+as_of: "YYYY-MM-DD"
+
+items:
+  - id: milk_example
+    on_hand: { amount: 1, unit: bottle }
+    level: medium
+    note: "пример"

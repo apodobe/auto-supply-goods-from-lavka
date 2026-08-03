@@ -1,0 +1,31 @@
+# Copy to config.yaml and fill in. Secrets stay in .env / Lavka session file.
+
+dry_run: true
+max_order_total: 8000
+min_items: 1
+
+# Moscow region id for Lavka headers
+web_city: "213"
+
+# Delivery — set via `python -m src.cli use-address` or fill fields below.
+address:
+  label: "Дом"
+  # address_id: ""  # recommended: from list_addresses / use-address
+  city: "Москва"
+  street: "Примерная улица"
+  house: "1"
+  flat: "1"
+  floor: ""
+  entrance: ""
+  comment: ""
+
+# Optional: force a specific saved card id from Lavka payment methods
+# payment_method_id: ""
+
+telegram:
+  quiet_start: true
+
+whitelist_path: whitelist.yaml
+holidays_path: holidays.yaml
+reconciliation_path: reconciliation.yaml
+rotation_path: rotation.yaml

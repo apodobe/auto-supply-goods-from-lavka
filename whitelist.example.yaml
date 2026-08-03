@@ -1,0 +1,39 @@
+# Пример whitelist. Скопируйте: cp whitelist.example.yaml whitelist.yaml
+#
+# Каждая позиция — подтверждённая карточка Лавки:
+#   1. Откройте товар на lavka.yandex.ru под вашим адресом
+#   2. slug — из URL: /good/<slug>
+#   3. product_id — из DevTools → Network → product или через `python -m src.cli smoke`
+#
+# enabled: false — временно не заказывать (остаток дома, нет на складе)
+# alternate_group — чередование (см. rotation.yaml)
+
+items:
+  - id: milk_example
+    name: Молоко 2.5% (замените на свою карточку)
+    category: food
+    enabled: true
+    product_id: "REPLACE_WITH_PRODUCT_ID"
+    slug: replace-with-slug-from-lavka-url
+    qty: 1
+    max_unit_price: 150
+
+  - id: pasta_example_a
+    name: Макароны форма A (пример чередования)
+    category: food
+    enabled: true
+    product_id: "REPLACE_WITH_PRODUCT_ID"
+    slug: replace-with-slug-from-lavka-url
+    alternate_group: pasta
+    qty: 1
+    max_unit_price: 200
+
+  - id: pasta_example_b
+    name: Макароны форма B (пример чередования)
+    category: food
+    enabled: true
+    product_id: "REPLACE_WITH_PRODUCT_ID"
+    slug: replace-with-slug-from-lavka-url
+    alternate_group: pasta
+    qty: 1
+    max_unit_price: 200

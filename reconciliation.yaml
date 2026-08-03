@@ -1,0 +1,4 @@
+# Сверка остатков после праздников. После обновления stock.yaml добавьте id сезона сюда
+# или: python -m src.cli reconcile --season sukkot_2026
+
+cleared_seasons: []

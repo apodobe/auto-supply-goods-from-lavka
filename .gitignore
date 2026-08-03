@@ -1,0 +1,18 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+*.egg-info/
+lavka_autopilot.egg-info/
+config.yaml
+cookies.json
+.DS_Store
+
+# Локальные данные пользователя (используйте *.example.yaml как шаблоны)
+whitelist.yaml
+stock.yaml
+consumption.yaml
+AGENTS.md
+.cursor/

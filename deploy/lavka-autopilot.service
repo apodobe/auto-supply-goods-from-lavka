@@ -1,0 +1,16 @@
+[Unit]
+Description=Lavka whitelist autopilot (oneshot order run)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/lavka-autopilot
+EnvironmentFile=-/root/.config/lavka-autopilot.env
+ExecStart=/opt/lavka-autopilot/.venv/bin/python -m src.cli once
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

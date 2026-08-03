@@ -1,0 +1,10 @@
+[Unit]
+Description=Weekly Lavka autopilot order (Sunday 11:00 MSK)
+
+[Timer]
+OnCalendar=Sun *-*-* 11:00:00
+Persistent=true
+Unit=lavka-autopilot.service
+
+[Install]
+WantedBy=timers.target
